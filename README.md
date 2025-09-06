@@ -1,7 +1,7 @@
 # 01-Individual Repo
 Template for individual student repo
 
-<img src="./images/thisisme.png" width="20%">
+<img src="![PXL_20250519_205343530 MP~3 (1)](https://github.com/user-attachments/assets/eab5889f-1495-4a7c-8f37-c65ae352cfbb)" width="20%">
 <p> This is me </p>
 
 ## Individual links
