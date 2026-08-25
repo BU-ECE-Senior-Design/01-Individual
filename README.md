@@ -17,9 +17,7 @@ Template for individual student repo
 This depends on your role as an engineer. Try these queries to set up
 your initial repo. You can always change this later.
 
-- EE: query "What is a good organization of a repo for an EE in a software-electronics-mechanical project?"
-- CE: query "what is a good organization of a repo for a computer engineer in a software-electrical-mechanical project?"
-- ME: query "what is a good organization of a repo for a mechanical engineer in a software-electrical-mechanical project?"
+- "What is a good organization of a repo for an (Electrical|Computer|Mechanical Engineer) in a software-electronics-mechanical project?"
 
 You can customize your based on your preferred tools (e.g., CAD
 software, IDE, etc.)
