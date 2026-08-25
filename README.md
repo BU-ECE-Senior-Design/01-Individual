@@ -2,20 +2,48 @@
 Template for individual student repo
 
 <img src="./images/thisisme.png" width="20%">
-<p> This is me </p>
+<p> Replace this image with your headshot photo</p>
 
 ## Individual links
 - [Log book]()
-- [Individual Google Drive]()
+- [Individual Google Drive Folder]()
 
 ## Team links
-- [Team Google Drive]()
+- [Team Google Drive folder]()
+- [Team Board]()
 
-## Course links
-- [ECE Senior Design Piazza Site](https://piazza.com/bu/fall2025/ec463/home)
-- [Blackboard](http://learn.bu.edu/)
+## Organization of repo
 
-## Optional features links
-- Team Jira
-- Team Confluence
-- Something else
+This depends on your role as an engineer. Try these queries to set up
+your initial repo. You can always change this later.
+
+- EE: query "What is a good organization of a repo for an EE in a software-electronics-mechanical project?"
+- CE: query "what is a good organization of a repo for a computer engineer in a software-electrical-mechanical project?"
+- ME: query "what is a good organization of a repo for a mechanical engineer in a software-electrical-mechanical project?"
+
+You can customize your based on your preferred tools (e.g., CAD
+software, IDE, etc.)
+
+Example:
+
+```
+my-project/
+├── .github/                # CI/CD workflows, issue templates, and pull request templates
+├── docs/                   # General documentation, images, and user manuals
+├── mechanical/             # CAD files, drawings, and simulations
+│   ├── cad/                # Source files (.sldprt, .step, .f3d)
+│   ├── drawings/           # 2D manufacturing drawings (.pdf, .dxf)
+│   └── simulations/        # FEA or CFD analysis files
+├── electronics/            # Schematics, PCBs, and BOMs
+│   ├── schematics/         # Schematic files (.sch, .kicad_sch)
+│   ├── pcb/                # Board layouts (.kicad_pcb, .brd)
+│   ├── gerbers/            # Manufacturing gerber files and drill files
+│   └── bom/                # Bill of Materials (.csv or spreadsheet)
+├── software/               # Code for firmware, companion apps, or scripts
+│   ├── firmware/           # Microcontroller source code (STM32, ESP32)
+│   ├── host/               # Companion software (Python scripts, GUI, mobile app)
+│   └── tests/              # Automated tests or test scripts
+├── .gitignore              # Files and folders for Git to ignore
+└── README.md               # Main project overview, setup guide, and quickstart
+
+```
