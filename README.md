@@ -12,7 +12,7 @@ Template for individual student repo
 - [Team Google Drive folder]()
 - [Team Board]()
 
-## Organization of repo
+## Organization of this repo
 
 This depends on your role as an engineer. Try these queries to set up
 your initial repo. You can always change this later.
